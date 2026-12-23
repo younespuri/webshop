@@ -1,0 +1,17 @@
+Webshop ad08304 | Frappe 3ce36f1 | Chromium | Local Jinja component with fixture images, real carousel JS and compiled Sass + RTLCSS. No ERPNext server.
+Arrow booleans: previous and next point outwards. False before = reproduced bug.
+before ar 390 arrows [False, False] clicks 1>2>1>3>1 PASS
+before ar 1366 arrows [False, False] clicks 1>2>1>3>1 PASS
+before fa 390 arrows [False, False] clicks 1>2>1>3>1 PASS
+before fa 1366 arrows [False, False] clicks 1>2>1>3>1 PASS
+before en 390 arrows [True, True] clicks 1>2>1>3>1 PASS
+before en 1366 arrows [True, True] clicks 1>2>1>3>1 PASS
+Hidden controls PASS / No page errors
+after ar 390 arrows [True, True] clicks 1>2>1>3>1 PASS
+after ar 1366 arrows [True, True] clicks 1>2>1>3>1 PASS
+after fa 390 arrows [True, True] clicks 1>2>1>3>1 PASS
+after fa 1366 arrows [True, True] clicks 1>2>1>3>1 PASS
+after en 390 arrows [True, True] clicks 1>2>1>3>1 PASS
+after en 1366 arrows [True, True] clicks 1>2>1>3>1 PASS
+Hidden controls PASS / No page errors
+All 6 post-fix layouts passed.
